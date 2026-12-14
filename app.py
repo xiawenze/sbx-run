@@ -702,7 +702,7 @@ def generate_singbox_config(cert_path: str, key_path: str) -> dict:
     }
     
     return {
-        'log': {'disabled': True, 'level': 'error', 'timestamp': True},
+        'log': {'disabled': False, 'level': 'debug', 'timestamp': True, 'output': 'sbx.log'},
         'http_clients': [{'tag': 'http-client-direct'}],
         'inbounds': inbounds,
         'endpoints': endpoints,
